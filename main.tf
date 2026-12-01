@@ -182,7 +182,7 @@ locals {
 }
 
 module "core" {
-  source = "git::https://github.com/miquido/terraform-docker-host.git?ref=v2.2.2"
+  source = "git::https://github.com/miquido/terraform-docker-host.git?ref=v2.5.0"
 
   hostname     = var.name
   vm_user      = "ubuntu"

@@ -1,3 +1,10 @@
+## [1.3.1](https://gitlab.miquido.com/miquido/terraform/proxmox-docker-host/compare/v1.3.0...v1.3.1) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** update terraform github.com/miquido/terraform-docker-host to v2.5.0 ([f58b797](https://gitlab.miquido.com/miquido/terraform/proxmox-docker-host/commit/f58b79731cdc982e461264e09f26f0b7d1a4e862))
+
 # [1.3.0](https://gitlab.miquido.com/miquido/terraform/proxmox-docker-host/compare/v1.2.2...v1.3.0) (2026-11-26)
 
 

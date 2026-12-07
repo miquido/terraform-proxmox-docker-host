@@ -77,13 +77,13 @@ make lint   # lint terraform code
 
 | Name | Version |
 | ---- | ------- |
-| <a name="requirement_proxmox"></a> [proxmox](#requirement\_proxmox) | ~> 0.106.0 |
+| <a name="requirement_proxmox"></a> [proxmox](#requirement\_proxmox) | ~> 0.125.0 |
 
 ## Providers
 
 | Name | Version |
 | ---- | ------- |
-| <a name="provider_proxmox"></a> [proxmox](#provider\_proxmox) | 0.106.0 |
+| <a name="provider_proxmox"></a> [proxmox](#provider\_proxmox) | 0.125.1 |
 
 ## Modules
 
